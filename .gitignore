@@ -1,0 +1,60 @@
+# Unity generated (recreated locally; don't review in PRs)
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]in/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+[Ss]erverData/
+[Uu]ser[Ss]ettings/
+
+# Visual Scripting (auto-generated)
+[Aa]ssets/Visual Scripting.Generated/
+
+# Addressables/AssetBundles runtime cache (keep .meta files)
+[Aa]ssets/[Ss]treamingAssets/aa/**
+![Aa]ssets/[Ss]treamingAssets/aa.meta
+![Aa]ssets/[Ss]treamingAssets/aa/**/*.meta
+
+# IDEs
+.vs/
+.vscode/
+.idea/
+*.sln.DotSettings.user
+*.DotSettings.user
+*.csproj.user
+*.unityproj.user
+
+# JetBrains Rider transient files
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/dictionaries
+.idea/**/shelf
+*.iml
+
+# Unity-generated project files (recreated by Unity)
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+
+# Crash/Profiler
+*.stacktrace
+sysinfo.txt
+
+# OS noise
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Optional: Asset Store tools
+[Aa]ssets/AssetStoreTools*
